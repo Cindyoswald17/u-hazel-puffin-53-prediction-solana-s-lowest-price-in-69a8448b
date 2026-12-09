@@ -24,6 +24,7 @@ def main() -> None:
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(ENTRY + "\n")
+    print(f"Wrote entry to {path}")
 
 
 if __name__ == "__main__":
